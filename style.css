@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#nav{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    padding: .5rem 5rem;
+    box-shadow: 5px 5px 20px black;
+    background: greenyellow;
+}
+.navbar .navbar-brand
+{
+ font-size: 25px;
+ font-weight: 800;
+}
+
+#navbarSupportedContent a{
+    color: brown;
+    border-bottom:  2px solid transparent;
+}
+
+#navbarSupportedContent a:hover{
+ border-bottom: 2px solid black;
+}
+
+#navbarSupportedContent button{
+    background-color: brown;
+    color: white;
+    border-radius: 15px;
+}
+
+
+section{
+    padding: 2rem 9%;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background:url(../../Downloads/vegetables-set-left-black-slate.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.home .content{
+    max-width: 50rem;
+}
+
+.home .content h1{
+    font-size: 5rem;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: aliceblue;
+}
+.home .content span{
+    font-size: 2.0rem;
+    color: wheat;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.home .content .btn{
+    display: inline-block;
+    margin: 1rem;
+    border-radius: 5rem;
+    background: greenyellow;
+    padding: .9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+.home .content .btn:hover{
+    background: white;
+}
+
+#Product{
+    background: burlywood;
+}
+
+#Product h1{
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+#Product img{
+    width: 200px;
+    height: 200px;
+}
+
+.card{
+    width: 250px;
+    height: 300px;
+    background: wheat !important;
+    border: none !important;
+    box-shadow: 15px 20px 20px black(0,0,0,.3),
+                insert 4px 4px 10px whitesmoke ;
+    border-radius: 20px !important;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 60px;
+    transition: .2s; 
+}
+
+.card:hover{
+    box-shadow: insert 5px 5px 10px rgba(0,0,0,.3),
+                insert -4px -4px 10px white;
+    transition: .2s;           
+     
+}
+
+#contact img{
+    height: 300px;
+    
+}
+#contact h1{
+      font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+#contact{
+    background-color: wheat;
+}
+
+.box{
+    width:80% !important;
+    background-color: tomato;
+    margin-top: 240px;
+}
+ form{
+    display: flex;
+    flex-direction: column;
+ }
+
+ #contact input{
+    margin: 10px 0px;
+ }
+
+ #contact textarea{
+    margin: 10px 0px;
+ }
+
+ footer{
+    width: 100%;
+    height: 30px;
+    background: black; 
+    margin-top: -30px;
+    text-align: center;
+    color: white;
+    padding: 3px;
+    margin-top: 5px;
+ }
+
+ #about{
+    background: wheat;
+
+ }
+
+ #about img{
+      height: 300px;
+      margin: 40px;
+ }
+
+ #about h1{
+
+    font-size: 50px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: black;
+
+ }
+
+ #about p{
+    color: brown;
+ }
+
+ #signin .card {
+  background: blanchedalmond ;
+  border: none;
+  box-shadow: 5px 5px 20px rgba(0,0,0,0.2);
+}
+#signin h2 {
+  font-weight: 700;
+  color: brown;
+}
+#signin .btn {
+  background-color: brown;
+  border: none;
+  font-weight: bold;
+}
+#signin .btn:hover {
+  background-color: salmon;
+  color: white;
+}
+
+
+#navbarSupportedContent .btn{
+    background-color: brown;
+    color: white;
+    border-radius: 15px;
+}
